@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="History Shorts Automation is a private video-production workflow that uses Google Drive to stage educational history clips before publishing.">
+  <title>History Shorts Automation</title>
+  <style>
+  :root { color-scheme: light; } body { max-width: 760px; margin: 0 auto; padding: 40px 24px; font: 17px/1.65 system-ui, -apple-system, Segoe UI, sans-serif; background:#fcfcfd; color:#1e293b; }
+  h1,h2 { line-height:1.25; color:#111827; } h1 { font-size:2.15rem; } h2 { font-size:1.25rem; margin-top:2rem; }
+  .badge {display:inline-block;background:#e0f2fe;color:#075985;padding:4px 10px;border-radius:12px;font-size:.85rem;font-weight:650}
+  a {color:#075bb6;} .box { background:white; border:1px solid #e5e7eb; border-radius:14px; padding:18px 22px; }
+  footer {margin-top:3rem;padding-top:1rem;border-top:1px solid #ddd;font-size:.9rem;color:#475569}
+  </style>
+</head>
+<body>
+  <span class="badge">Private-use automation</span>
+  <h1>History Shorts Automation</h1>
+  <p>History Shorts Automation helps run an independent educational short-video project. It supports the production, checking, temporary storage and scheduling of original short videos about historical events.</p>
+  <section class="box">
+    <h2>What the application does</h2>
+    <p>After a history video is generated and checked in a private GitHub Actions workflow, the application uses its authorised Google Drive connection to upload the video to a dedicated staging folder. A separate publication workflow may then import the video into Metricool for scheduling on TikTok and YouTube Shorts. Temporary public-link access to staging videos is removed once transfer is confirmed where supported.</p>
+    <p>The service is used privately by the channel operator. It is not a publicly available Google Drive file-management service.</p>
+  </section>
+  <h2>Google Drive permission</h2>
+  <p>Google may display a broad Drive access request (read, create, edit and delete files). The workflow is intended to operate only on video files and staging folders designated for History Shorts. This scope technically grants broader access than the workflow's intended usage.</p>
+  <h2>Privacy and control</h2>
+  <p>Read the <a href="privacy.html">Privacy Policy</a> for details about what Google data is accessed, where credentials are stored, the temporary sharing of videos and how to revoke access.</p>
+  <footer><p>History Shorts Automation · Independent, privately operated educational video production project</p><p><a href="privacy.html">Privacy Policy</a></p></footer>
+</body>
+</html>
